@@ -1,0 +1,19 @@
+.nav-container{
+    background-color: black;
+    padding: 20px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    justify-content: space-around;
+    /* align-items: end; */
+    color: white;
+    flex-direction: column;
+    height: 400px;
+    padding-left: 30px;
+}
+.item1,.item2,.item3,.item4{
+    display: inline;
+    justify-content: space-around;
+    
+}

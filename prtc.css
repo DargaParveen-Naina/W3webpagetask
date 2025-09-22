@@ -1,0 +1,20 @@
+.nav-container{
+    border: 2px solid black;
+    position: relative;
+    width: 100%;
+    
+}
+.first-container{
+    background-color: aquamarine;
+ 
+}
+.second-container{
+    background-color: brown;
+    position: absolute;
+}
+.item1,.item2,.item3{
+    display: inline-block;
+    position: absolute;
+    
+    
+}

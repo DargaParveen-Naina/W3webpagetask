@@ -1,0 +1,41 @@
+.container{
+    border: 2px solid;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    /* justify-content: start;
+    justify-content: end;
+    justify-content: center; */
+    justify-content: space-around;
+    justify-content: space-between;
+    justify-content: space-evenly;
+    height: 500px;
+    align-items: center;
+    justify-content: center;
+    align-items: start;
+    /* align-items: end; */
+    /* align-items: stretch; */
+    flex-direction: column;
+    flex-direction: column-reverse;
+    
+}
+.item-1{
+    padding: 10px;
+    background-color: blueviolet;
+}
+.item-2{
+    padding: 10px;
+    background-color: palevioletred;
+}
+.item-3{
+    padding: 10px;
+    background-color: yellow;
+}
+.item-4{
+    padding: 10px;
+    background-color: cadetblue;
+}
+.item-5{
+    padding: 10px;
+    background-color: gray;
+}

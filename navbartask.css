@@ -1,0 +1,53 @@
+.container{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+}
+.nav-container1{
+    background-color: black;
+    display: flex;
+    padding: 15px;
+    text-align: center;
+    justify-content: space-between;
+}
+.bi{
+    font-size: large;
+    color: white;
+    cursor: pointer;
+}
+.audio{
+    text-align: center;
+    color: white;
+}
+.nav-container2{
+    background-color: black;
+    padding: 10px;
+    flex-direction: column;
+    width: 100px;
+    display: flex;
+    text-align: center;
+    gap: 40px;
+    height: 300px;
+}
+.bi{
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+}
+.nav-container4{
+    background-color: black;
+    display: flex;
+    padding: 15px;
+    text-align: center;
+    justify-content: space-between;
+}
+.bi{
+    font-size: large;
+    color: white;
+    cursor: pointer;
+}
+
+
+

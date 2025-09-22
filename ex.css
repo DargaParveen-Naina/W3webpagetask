@@ -1,0 +1,9 @@
+.projects-container {
+    display: flex;
+    gap: 20px; /* space between images */
+}
+.project img {
+    width: 100%; /* make images fit the container */
+    max-width: 400px; /* optional max size */
+    height: auto;
+}

@@ -1,0 +1,26 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.card-container{
+    width: 100%;
+    display: inline-block;
+    display: flex;
+    position: relative;
+}
+.card-item-1,.card-item-2,.card-item-3,.card-item-4,.card-item-5,.card-item-6,.card-item-7,.card-item-8{
+    width: 100%;
+    display: inline-block;
+    margin: 15px;
+    margin-top: 15px;
+    margin-left: 40px;
+    display: flex;
+}
+img{
+    width: 310px;
+    height: 450px;
+}
+h3{
+    display: inline-block;
+
+}

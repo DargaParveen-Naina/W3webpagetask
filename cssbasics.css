@@ -1,0 +1,12 @@
+.container{
+    width: 200px;
+    height: 200px;
+    background-color: blueviolet;
+}
+
+/* default properties of flex shrink */
+/* gap-->space between each container */
+/*
+flex:wrap-->responsive in wrap size */
+/* flex-grow:1--->spaces doesn't cover */
+

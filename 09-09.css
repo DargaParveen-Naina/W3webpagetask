@@ -1,0 +1,49 @@
+/* decadent selector */
+
+div h1{                    
+    background-color:purple;
+}
+
+/* child selector */
+div>h1{                    
+    background-color:purple;
+}
+
+/* next sibling */
+div+h1{                    
+    background-color:purple;
+}
+
+/* general sibling */
+div~h1{  
+    background-color:purple;
+}
+div{
+    width: 200px;
+    height: 300px;
+}
+p{
+    text-align: center;
+    /* text-transform:capitalize; */
+    /* text-transform: uppercase;
+    text-transform: lowercase; */
+    /* text-transform: none; */
+    /* text-align: justify;
+    text-align: right; */ 
+    text-shadow: 10px;   
+}   
+div>a{
+    /* text-decoration: dashed; */
+}             
+
+
+
+
+
+
+
+
+
+
+
+

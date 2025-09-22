@@ -1,0 +1,12 @@
+body{
+    text-align: center;
+}
+
+
+.container{
+    width: 800px;
+    height: 500px;
+    border: 2px solid black;
+    padding-left: 80px;
+}
+

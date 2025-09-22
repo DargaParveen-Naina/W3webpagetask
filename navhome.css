@@ -1,0 +1,14 @@
+.nav-container{
+    /* background-color: black; */
+    display: flex;
+    /* border: 2px solid black; */
+    justify-content: center;
+    justify-content: space-around;
+    flex-direction: column;
+    height: 500px;
+    padding: 20px;
+    color: black;
+}
+.nav navitem item-1{
+    height: 400px;
+}
